@@ -5,7 +5,9 @@
     <link rel="shortcut icon" href="Iron-Devil-Ids-3d-Icons-20-Ico-zilla.32.png" type="image/png">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="description" content="Mohnish Srikanth - Cloud Data Engineer building production data applications and scalable pipelines with PySpark, Snowflake, Kafka, Databricks, and AWS." />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
     <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
   </head>
   <body class="is-preload">
@@ -15,15 +17,24 @@
 
         <!-- Header -->
           <header id="header" class="alt">
+            <p class="eyebrow">CLOUD DATA ENGINEER - BENGALURU, INDIA</p>
             <h1>Mohnish Srikanth</h1>
-            <p>Data Engineer & Backend Developer<br />
+            <p class="hero-summary">Building dependable data products for investment banking and insurance.</p>
+            <ul class="actions special hero-actions">
+              <li><a href="#second" class="button primary scrolly">Explore my work <span aria-hidden="true">&darr;</span></a></li>
+              <li><a href="mailto:mohnishsrikanth@gmail.com" class="button">Get in touch</a></li>
+            </ul>
+            <div class="hero-visual" id="data-constellation" role="img" aria-label="Interactive data platform constellation. Move your cursor over the network to explore sources, processing, lakehouse, and insights.">
+              <canvas class="constellation-canvas" aria-hidden="true"></canvas>
+              <span class="constellation-tooltip" aria-live="polite"></span>
+            </div>
           </header>
 
         <!-- Nav -->
           <nav id="nav">
             <ul>
-              <li><a href="#intro" class="active">Introduction</a></li>
-              <li><a href="#first">Work Experience</a></li>
+              <li><a href="#intro" class="active">About</a></li>
+              <li><a href="#first">Experience</a></li>
               <li><a href="#second">Projects</a></li>
               <li><a href="#third">Education</a></li>
             </ul>
@@ -33,34 +44,12 @@
           <div id="main">
 
             <!-- Introduction -->
-              <section id="intro" class="main">
-                <div class="spotlight">
-                  <div class="content">
-                    <header class="major">
-                      <h2>About me</h2>
-                    </header>
-                    <p>
-                      I’m a Cloud Data Engineer and Backend Developer who loves solving complex problems with clean, scalable code.
-                    </p>
-                    <p>
-                      Right now, I’m at Deloitte USI, where I build data pipelines and backend systems that help investment firms make smarter decisions. I work with tools like Python, PL/SQL, AWS, and Snowflake to turn raw financial data into meaningful insights.
-                    </p>
-                    <p>
-                      Before this, I interned at Volopay, developing REST APIs and microservices using Ruby on Rails and PostgreSQL—and helped cut database costs by optimizing heavy-load queries.
-                    </p>
-                    <p>
-                      Outside of work, I enjoy experimenting with data-driven projects. A few highlights: a Reddit data pipeline using Airflow and AWS, and a real-time voting system built with Spark, Kafka, and Streamlit.
-                    </p>
-                    <p>
-                      I’m always up for building cool stuff and learning something new along the way.
-                    </p>
-                    <!-- <ul class="actions">
-                      <li><a href="generic.html" class="button">Learn More</a></li>
-                    </ul> -->
-                  </div>
-                  <span class="image"><img src="WhatsApp Image 2023-03-08 at 1.43.32 AM.jpeg" alt="" /></span>
-                </div>
-              </section>
+              <section id="intro" class="main"><div class="spotlight"><div class="content"><header class="major"><h2>About me</h2></header>
+<p>Data Engineer with 3 years of production experience building and owning mission-critical accounting applications for US investment banking and insurance clients.</p>
+<p>At Deloitte USI, I build scalable data pipelines and production applications for institutional clients managing more than $140B in assets. My work includes RollForward, which tracks account balance movements across 18 portfolios, and an NII forecasting application that helps accountants plan investment returns.</p>
+<p>Previously, I developed Ruby on Rails APIs and microservices at Volopay, integrating with major accounting platforms and reducing database costs by 40% through PostgreSQL query optimization.</p>
+<p>My projects include Gatch AI, a sports analytics and insight platform, and a real-time voting system built with Spark, Kafka, PostgreSQL, and Streamlit.</p>
+<p>I work across Python, PySpark, SQL, Snowflake, Databricks, Kafka, and AWS, with a focus on dependable data products and automation.</p></div><span class="image"><img src="WhatsApp Image 2023-03-08 at 1.43.32 AM.png" alt="Mohnish Srikanth" /></span></div></section>
 
             <!-- First Section -->
               <section id="first" class="main special">
@@ -73,12 +62,12 @@
                       <li>
                         <span class="icon solid major style5 fa-cloud"></span>
                         <h3>Deloitte USI</h3>
-                        <p>At Deloitte USI, I design and build scalable data pipelines and backend solutions for top investment firms. My work supports financial forecasting, reporting, and risk analysis with a strong focus on performance and reliability.</p>
+                        <p>Build and own production accounting applications and scalable ETL pipelines for investment banking and insurance clients. Delivered RollForward migration tooling and automated SFTP pipelines across 20+ organizations. Recipient of the Deloitte Applause Award.</p>
                       </li>
                       <li>
                         <span class="icon solid major style1 fa-code"></span>
                         <h3>Volopay</h3>
-                        <p>At Volopay, I developed and optimized REST APIs and microservices for a fast-paced fintech platform. I improved system performance and helped reduce database costs by fine-tuning high-load SQL queries.</p>
+                        <p>Developed Ruby on Rails APIs and microservices integrated with QuickBooks, Xero, Oracle NetSuite, and Microsoft Dynamics 365. PostgreSQL query optimization reduced database costs by 40%.</p>
                       </li>
                     </ul>
                   </div>
@@ -97,25 +86,26 @@
               </header>
               <ul class="features">
                 <li>
-                  <a href = "https://github.com/mohnish-srikanth/RedditDataEng">
+                  <a href="https://github.com/mohnish-srikanth" target="_blank" rel="noopener" aria-label="Visit GitHub profile for Gatch AI">
                     <span class="icon solid major style4 fa-database"></span>
                   </a>
-                  <h3>Reddit Data Pipeline</h3>
-                  <p>Designed and automated an end-to-end data pipeline to extract, transform, and load Reddit API data into cloud-based analytics platforms for streamlined reporting and insights.</p>
+                  <h3>Gatch AI - Sports Analytics Platform</h3>
+                  <p>An AI-powered ingestion and analytics platform combining sports APIs, ETL transformations, and automated insight generation with FastAPI, Streamlit, OpenAI, and AWS.</p>
+                  <p class="card-action"><a href="https://github.com/mohnish-srikanth" target="_blank" rel="noopener" class="button">GitHub <span aria-hidden="true">&#8599;</span></a></p>
                 </li>
                 <li>
-                  <a href = "https://github.com/mohnish-srikanth/rtvote">
+                  <a href="https://github.com/mohnish-srikanth/rtvote" target="_blank" rel="noopener" aria-label="View Real-Time Voting System source code">
                     <span class="icon major style2 fa-hand-rock"></span>
                   </a>
                   <h3>Real-time Voting System</h3>
-                  <p>Developed a scalable real-time voting platform enabling high-volume concurrent voting with reliable data streaming, processing, storage, and live visualization.</p>
+                  <p>A streaming platform using Kafka and Zookeeper, PySpark, PostgreSQL, and Streamlit to process concurrent votes and display live results.</p>
+                  <p class="card-action"><a href="https://github.com/mohnish-srikanth/rtvote" target="_blank" rel="noopener" class="button">View source <span aria-hidden="true">&#8599;</span></a></p>
                 </li>
                 <li>
-                  <a href = "https://github.com/mohnish-srikanth/moniMailer/tree/master">
-                    <span class="icon major style6 fa-envelope-open"></span>
-                  </a>
-                  <h3>Personal AI Mailer Assistant</h3>
-                  <p>A Telegram bot that uses ChatGPT to draft and automatically send emails from your Gmail account based on natural language instructions.</p>
+                  <span class="icon solid major style6 fa-project-diagram"></span>
+                  <h3>Production Data Applications</h3>
+                  <p>RollForward and NII forecasting applications built for accounting workflows, portfolio balance tracking, and investment return projections.</p>
+                  <p class="card-action"><a href="work_detail.html" class="button">Experience details <span aria-hidden="true">&#8594;</span></a></p>
                 </li>
               </ul>
               <footer class="major">
@@ -130,23 +120,8 @@
 								<header class="major">
 									<h2>Education</h2>
 								</header>
-								<ul class="statistics">
-									<li class="style1">
-										<span class="icon solid fa-star"></span>
-										<strong>7.36</strong> Current CGPA
-									</li>
-									<li class="style5">
-										<span class="icon fa-bookmark"></span>
-										<strong>83.8%</strong> CBSE 12th Boards
-									</li>
-									<li class="style3">
-										<span class="icon solid fa-school"></span>
-										<strong>8.6</strong> CBSE 10th Boards
-									</li>
-								</ul>
-								<p>I am graduated from PES University, Bangalore, with an undergrad degree in B.Tech Computer Science and Engineering with a specialization in Data Science and Machine Learning. During this extensive and highly knowledgable course, I learnt and worked with many technologies that are widely used.</p>
-                <p>I completed my 11th and 12th grade in the stream of Science with Economics from DPS South Bangalore (CBSE) and my 10th grade from 
-                  Sri Kumaran's Children's Home (CBSE).</p>
+								<ul class="statistics"><li class="style1"><span class="icon solid fa-star"></span><strong>2019-2023</strong> PES University</li><li class="style5"><span class="icon fa-bookmark"></span><strong>B.Tech</strong> Computer Science</li><li class="style3"><span class="icon solid fa-school"></span><strong>Scholarship</strong> Academic Excellence</li></ul>
+								<p>B.Tech in Computer Science and Engineering from PES University, Bengaluru, with a specialization in Machine Intelligence and Data Science. Electives included NLP, Big Data Analytics, Machine Intelligence, and Computer Vision.</p>
 							</section>
 
  
@@ -157,12 +132,11 @@
               <section>
                 <h2>Get in touch!</h2>
                 <dl class="alt">
-                  <dt>Address</dt>
-                  <dd>Concorde Napa Valley &bull; Kanakapura Road &bull; Bangalore &bull; India</dd>
                   <dt>Phone</dt>
                   <dd>+91 9731554009</dd>
                   <dt>Email</dt>
-                  <dd><a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcRzCpZjfTKLZgnxKLBxXfLPLDPVvwXgvKSfwBbHSLvVCxFsGJwkCrdDHhncxwLSxkrJzjTdL" target="_new">mohnishsrikanth@gmail.com</a></dd>
+                  <dd><a href="mailto:mohnishsrikanth@gmail.com">mohnishsrikanth@gmail.com</a></dd>
+                  <dd><button class="email-action" type="button" data-copy-email>Copy email <span aria-hidden="true">↗</span></button><span class="email-status" aria-live="polite"></span></dd>
                 </dl>
                 <ul class="icons">
                   <!-- <li><a href="#" class="icon brands fa-twitter alt"><span class="label">Twitter</span></a></li>
@@ -184,7 +158,10 @@
       <script src="assets/js/browser.min.js"></script>
       <script src="assets/js/breakpoints.min.js"></script>
       <script src="assets/js/util.js"></script>
+      <button class="page-top" type="button" aria-label="Back to top">&#8593;</button>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/portfolio.js"></script>
+      <script src="assets/js/constellation.js"></script>
 
   </body>
 </html>
